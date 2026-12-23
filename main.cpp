@@ -17,8 +17,7 @@ int main()
             )
             + " port=5432 "
             "dbname=todo_db "
-            "user=todo_user "
-            "password=0000"
+            "user=todo_user"
         };
 
         pqxx::work transaction{db};
