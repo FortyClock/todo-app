@@ -1,0 +1,10 @@
+app:
+  replicas: 1
+  image: ghcr.io/fortyclock/todo-app:1.0
+  imagePullSecrets: []
+
+postgres:
+  image: postgres:17.12-trixie
+  existingSecret: postgres-secret
+  storageClass: local-path
+  storageSize: 1Gi
